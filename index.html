@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Price Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="m-0 p-0 flex flex-col justify-center items-center">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+@layer utilities{
+  .scrollbar-none::-webkit-scrollbar{
+    display: none;
+  }
+  .scrollbar-none{
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+<h1 class="text-center text-[20px] font-medium">Product Price Calculator</h1>
+<br>
+<div class="priceCOntainer scrollbar-none w-[380px] h-[300px] border-[1px] rounded-[10px] overflow-scroll grid grid-cols-1 justify-self-center justify-items-center gap-[5px] border-gray-200 bg-yellow-500 text-white">
+  <h1 class="TotalPrice text-center text-[20px] font-medium pt-[10px] tracking-wider">Total Price : 0 Taka</h1>
+</div>
+<br>
+<div class="conta grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 justify-self-center justify-items-center gap-[10px]">
+  <div class="w-[250px] h-[350px] border border-gray-200 bg-white rounded-xl shadow-lg overflow-hidden flex flex-col justify-between items-center p-4 ">
+<img src="https://media.foot-store.com/catalog/product/cache/image/1800x/9df78eab33525d08d6e5fb8d27136e95/a/d/adidas_je6077_1_apparel_photography_front_view_white.jpg" 
+  alt="" class="object-cover w-[200px] h-[200px] rounded-lg shadow-md p-[5px]">
+  <h1 class="price font-semibold text-[20px]" data-set="390">Price : 390 Taka</h1>
+    <button class="buy mt-4 px-6 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold rounded-lg shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">
+      Buy
+    </button>
+  </div>
+  <div class="w-[250px] h-[350px] border border-gray-200 bg-white rounded-xl shadow-lg overflow-hidden flex flex-col justify-between items-center p-4 transition-transform duration-300 hover:scale-105">
+<img src="https://i0.wp.com/www.copycatz.in/wp-content/uploads/2024/08/liverpool-away-2024-25-jersey.webp?fit=2000%2C2000&ssl=1" alt="" class="object-cover w-[200px] h-[200px] rounded-lg shadow-md p-[5px]">
+  <h1 class="price font-semibold text-[20px]" data-set="350">Price : 350 Taka</h1>
+    <button class="buy mt-4 px-6 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold rounded-lg shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">
+      Buy
+    </button>
+  </div>
+  <div class="w-[250px] h-[350px] border border-gray-200 bg-white rounded-xl shadow-lg overflow-hidden flex flex-col justify-between items-center p-4 transition-transform duration-300 hover:scale-105">
+    <img src="https://shop.realmadrid.com/_next/image?url=https%3A%2F%2Flegends.broadleafcloud.com%2Fapi%2Fasset%2Fcontent%2FRMCFMZ0920_1.jpg%3FcontextRequest%3D%257B%2522forceCatalogForFetch%2522%3Afalse%2C%2522forceFilterByCatalogIncludeInheritance%2522%3Afalse%2C%2522forceFilterByCatalogExcludeInheritance%2522%3Afalse%2C%2522applicationId%2522%3A%252201H4RD9NXMKQBQ1WVKM1181VD8%2522%2C%2522tenantId%2522%3A%2522REAL_MADRID%2522%257D&w=3840&q=50" 
+         alt="" 
+         class="object-cover w-[200px] h-[200px] rounded-lg shadow-md p-[5px]">
+  <h1 class="price font-semibold text-[20px]" data-set="400">Price : 400 Taka</h1>
+    <button class="buy mt-4 px-6 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold rounded-lg shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">
+      Buy
+    </button>
+  </div>
+  <div class="w-[250px] h-[350px] border border-gray-200 bg-white rounded-xl shadow-lg overflow-hidden flex flex-col justify-between items-center p-4 transition-transform duration-300 hover:scale-105">
+    <img src="https://images.prodirectsport.com/ProductImages/List/1035915_List_2017854.jpg" 
+         alt="" 
+         class="object-cover w-[200px] h-[200px] rounded-lg shadow-md p-[5px]">
+  <h1 class="price font-semibold text-[20px]" data-set="450">Price : 450 Taka</h1>
+    <button class="buy mt-4 px-6 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold rounded-lg shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">
+      Buy
+    </button>
+  </div>
+  <div class="w-[250px] h-[350px] border border-gray-200 bg-white rounded-xl shadow-lg overflow-hidden flex flex-col justify-between items-center p-4 transition-transform duration-300 hover:scale-105">
+<img src="https://www.sportsa.co.za/cdn/shop/files/SportSA_Shoe_Background_Template_-_2025-07-18T122316.196.jpg?v=1752834478" alt=""  class="object-cover w-[200px] h-[200px] rounded-lg shadow-md p-[5px]">
+  <h1 class="price font-semibold text-[20px]" data-set="430">Price : 430 Taka</h1>
+<button class="buy mt-4 px-6 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold rounded-lg shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">Buy</button>
+  </div>
+  <div class="w-[250px] h-[350px] border border-gray-200 bg-white rounded-xl shadow-lg overflow-hidden flex flex-col justify-between items-center p-4 transition-transform duration-300 hover:scale-105">
+<img src="https://diamu.com.bd/wp-content/uploads/2024/07/AC-Milan-Home-Kit-2024-25.jpg" alt=""  class="object-cover w-[200px] h-[200px] rounded-lg shadow-md p-[5px]">
+  <h1 class="price font-semibold text-[20px]" data-set="500">Price : 500 Taka</h1>
+<button class="buy mt-4 px-6 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold rounded-lg shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">Buy</button>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
